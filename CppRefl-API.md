@@ -9,7 +9,7 @@
 # `cpprefl::TypeInfo`
 Most `*Info` classes are only created at runtime when they are explicitly reflected. `TypeInfo`'s are distinct in that a type doesn't necessarily need to be explicitly reflected for their accompanying `TypeInfo` to be created. 
 
-There are things you can't explicitly reflect, like builtins (`int`, `bool`, etc.) or 3rd party classes and enums. However, you may use these types as fields, function return values, and function argument types, so therefore we need to create their `TypeInfo` data.
+There are things you can't explicitly reflect, like builtins (`int`, `bool`, etc.) or 3rd party classes and enums. However, you may use these types as fields, function return values, and function argument types, therefore we need to create their `TypeInfo` data.
 
 For example, take the following code:
 ```cpp
