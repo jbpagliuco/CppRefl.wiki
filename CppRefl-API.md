@@ -1,9 +1,10 @@
 # Reflection Types
 - `TypeInfo`: Information about any type that participates in reflection (see [below for more information](#cpprefltypeinfo)).
 - `TypeInstanceInfo`: An instance of a type. Contains information about constness, whether or not something is an array or a pointer, etc.
+
 - `ClassInfo`: Information about any class that is explicitly reflected.
-- `FieldInfo`: Information about reflected fields in a class.
 - `EnumInfo`: Information about any enum that is explicitly reflected.
+- `FieldInfo`: Information about reflected fields in a class.
 - `FunctionInfo`: Information about reflected functions (both static and member).
 
 # `cpprefl::TypeInfo`
