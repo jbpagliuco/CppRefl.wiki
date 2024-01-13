@@ -1,5 +1,15 @@
+# Reflection Types
+- `TypeInfo`: Information about any type that participates in reflection (see [below for more information](#cpprefltypeinfo)).
+- `TypeInstanceInfo`: An instance of a type. Contains information about constness, whether or not something is an array or a pointer, etc.
+- `ClassInfo`: Information about any class that is explicitly reflected.
+- `FieldInfo`: Information about reflected fields in a class.
+- `EnumInfo`: Information about any enum that is explicitly reflected.
+- `FunctionInfo`: Information about reflected functions (both static and member).
+
 # `cpprefl::TypeInfo`
-`TypeInfo`'s are distinct from the other *Info classes (`ClassInfo`, `EnumInfo`, etc.). All types that are explicitly reflected or referenced implicitly by other reflected code will have a `TypeInfo`.
+Most `*Info` classes are only created at runtime when they are explicitly reflected. `TypeInfo`'s are distinct in that a type doesn't necessarily need to be explicitly reflected for their accompanying `TypeInfo` to be created. 
+
+There are things you can't explicitly reflect, like builtins (`int`, `bool`, etc.) or 3rd party classes and enums. However, you may use these types as fields, function return values, and function argument types, so therefore we need to create their `TypeInfo` data.
 
 For example, take the following code:
 ```cpp
