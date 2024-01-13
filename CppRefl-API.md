@@ -1,5 +1,5 @@
-# cpprefl::TypeInfo
-`TypeInfo`'s are distinct from the other *Info classes (`ClassInfo`, `EnumInfo`, etc.). All types that are explicitly reflected or referenced implicitly by other reflected code will have a type.
+# `cpprefl::TypeInfo`
+`TypeInfo`'s are distinct from the other *Info classes (`ClassInfo`, `EnumInfo`, etc.). All types that are explicitly reflected or referenced implicitly by other reflected code will have a `TypeInfo`.
 
 For example, take the following code:
 ```cpp
