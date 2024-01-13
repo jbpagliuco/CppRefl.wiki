@@ -1,4 +1,5 @@
 # Reflection Types
+The following types exist in both C# and C++ code.
 - `TypeInfo`: Information about any type that participates in reflection (see [below for more information](#cpprefltypeinfo)).
 - `TypeInstanceInfo`: An instance of a type. Contains information about constness, whether or not something is an array or a pointer, etc.
 - `ClassInfo`: Information about any class that is explicitly reflected.
