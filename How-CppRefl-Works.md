@@ -8,7 +8,7 @@ CppRefl's compiler and code generator are written in C#/.NET 8.0.
 
 There is a significant amount of data available to you in this first compiler/code generation phases, not all of which is available at runtime. For example, when you reflect a class with a non-reflected base class, the compiler still collects information about that base class.
 
-\* _CppRefl does not provide a build of Clang, and therefore requires you to have it present on your machine and accessible via the environment you launch the CppRefl compiler in). CppRefl does however include the libClang bindings that it uses to gain access to Clang's AST._
+\* _CppRefl does not provide a build of Clang, and therefore requires you to have it present on your machine and accessible via the environment you launch the CppRefl compiler in. CppRefl does however include the libClang bindings that it uses to gain access to Clang's AST._
 
 # The Runtime
 The CppRefl runtime library consists of the C++ code that is available to you during the runtime of your program. There is significantly less information at your disposal by default in the runtime. This is intentional for a few reasons:
