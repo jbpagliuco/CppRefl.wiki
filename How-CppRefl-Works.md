@@ -13,7 +13,7 @@ There is a significant amount of data available to you in this first compiler/co
 # The Runtime
 The CppRefl runtime library consists of the C++ code that is available to you during the runtime of your program. There is significantly less information at your disposal by default in the runtime. This is intentional for a few reasons:
 - Generally you use C++ to achieve highly performant code.
-- We try to follow the C++ mantra of "Not paying for what you don't use".
+- We try to follow the C++ mantra of "Don't pay for what you don't use".
 - You probably don't need access to the full suite of the raw reflection data at runtime. Often you can directly generate code that uses that information more directly.
 
 CppRefl does not use data files to store its runtime reflection data. Instead all of that data is generated as code and therefore directly part of your executable. This is simpler than using file I/O, and probably more efficient to. It also means a lot of your reflection data is accessible during the compilation phase of your program.
